@@ -69,9 +69,8 @@ class Game:
                 self.board[(new_hex.q, new_hex.r)] = Tile(hex=new_hex)
 
     def play_move(self, hex):
-        print(len(self.board.items()))
         tile = self.board.get((hex.q, hex.r))
-        print(tile)
+
         if tile is None:
             return
 
@@ -111,7 +110,7 @@ class Game:
                     axis.append(EMPTY_COLOR)
 
             if has_six_consecutive_identical(axis):
-                print("game over")
+                print("Game over")
                 return True
         return False
 
